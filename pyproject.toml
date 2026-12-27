@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fx-vol-lab"
+version = "0.1.0"
+description = "Systematic FX options research toolkit: pricing, vol surfaces, realized-vol forecasting, hedging simulation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy", "pandas", "scipy"]
+
+[project.optional-dependencies]
+charts = ["matplotlib"]
+
+[tool.setuptools]
+packages = ["fx_vol_lab"]
